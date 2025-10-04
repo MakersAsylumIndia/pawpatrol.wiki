@@ -1,1 +1,1 @@
-123
+We kicked off the workshop with an introductory session where we got to know our groups and discussed our initial project ideas. Later, we learned how to safely use different hand tools and created the wooden base for our stamp, which was a fun way to start working hands-on. In the afternoon, we tried soldering for the first time to make a blinky badge—it was really satisfying to see the LED light up after connecting everything correctly.
