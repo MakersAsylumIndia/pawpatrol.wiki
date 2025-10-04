@@ -1,0 +1,1 @@
+We made more progress on the new CAD sketch, though we still ran into a few design errors that needed fixing. On the hardware side, we built the circuit on a breadboard and began cutting PVC pipes to form the body of our fake dog. It was a messy but rewarding day—lots of teamwork and troubleshooting.
