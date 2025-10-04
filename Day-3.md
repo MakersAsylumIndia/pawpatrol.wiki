@@ -1,0 +1,1 @@
+A bit of a setback today—our previous CAD sketch was scrapped, so we had to start from scratch. It was frustrating at first, but it taught us the importance of flexibility. We also started working on the first part of our circuit diagram, which felt like a fresh start in a good way.
