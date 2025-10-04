@@ -1,0 +1,1 @@
+Today is our last day to work on our prosthetic leg, which is kind of alarming. We've completed about 60% of our work. We are yet to 3D print some parts- to finish making both our joints, and to add an extension for the motor. After the 3D printing, we have to assemble everything to make our final prototype.
